@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 155" role="img" aria-label="Languages in my public repos: Rust 73.9%, Python 10.6%, TypeScript 5.3%, Vue 4.9%, Other 5.4%"><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<text x="10" y="30" font-size="22" fill="#f5b14c" font-weight="700" text-anchor="start">Core sample</text>
+<text x="990" y="30" font-size="20" fill="#c9b896" font-weight="400" text-anchor="end">languages in my public repos</text>
+<clipPath id="core"><rect x="10" y="50" width="980" height="56" rx="28"/></clipPath><g clip-path="url(#core)">
+<path d="M10,50H990V106H10Z" fill="#3a2a22"/>
+<path d="M10,50H937.6q9,14 0,28t0,28H10Z" fill="#5e341f"/>
+<path d="M10,50H890.0q9,14 0,28t0,28H10Z" fill="#8d4a22"/>
+<path d="M10,50H838.0q9,14 0,28t0,28H10Z" fill="#c8752d"/>
+<path d="M10,50H734.0q9,14 0,28t0,28H10Z" fill="#f5b14c"/>
+</g>
+<circle cx="18" cy="134" r="7" fill="#f5b14c" stroke="#c9b896"/>
+<text x="34" y="140" font-size="18" fill="#c9b896" font-weight="400" text-anchor="start">Rust 73.9%</text>
+<circle cx="176" cy="134" r="7" fill="#c8752d" stroke="#c9b896"/>
+<text x="192" y="140" font-size="18" fill="#c9b896" font-weight="400" text-anchor="start">Python 10.6%</text>
+<circle cx="356" cy="134" r="7" fill="#8d4a22" stroke="#c9b896"/>
+<text x="372" y="140" font-size="18" fill="#c9b896" font-weight="400" text-anchor="start">TypeScript 5.3%</text>
+<circle cx="569" cy="134" r="7" fill="#5e341f" stroke="#c9b896"/>
+<text x="585" y="140" font-size="18" fill="#c9b896" font-weight="400" text-anchor="start">Vue 4.9%</text>
+<circle cx="705" cy="134" r="7" fill="#3a2a22" stroke="#c9b896"/>
+<text x="721" y="140" font-size="18" fill="#c9b896" font-weight="400" text-anchor="start">Other 5.4%</text>
+</svg>
